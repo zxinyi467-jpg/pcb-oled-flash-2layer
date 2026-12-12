@@ -1,0 +1,4 @@
+Components: 9 Pads: 32 Vias: 9 Nets: 10
+Top / bottom copper segments: 37 19
+Min different-net copper gap: 0.330 mm. Edge: 1.200 mm.
+PASS: endpoint connectivity, 0.20 mm different-net gap and 0.30 mm edge margin.

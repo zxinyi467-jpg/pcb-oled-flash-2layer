@@ -2,9 +2,13 @@
 
 **原理图与双层布线 · Altium Designer · I²C · SPI · W25Q64JV**
 
-为 [STM32 智能灌溉与环境监测系统](https://github.com/zxinyi467-jpg/stm32-irrigation-environment) 设计一块双层接口板，集中连接 OLED 与外部 Flash，并提供测量点。
+为 [STM32 智能灌溉与环境监测系统](https://github.com/zxinyi467-jpg/stm32-irrigation-environment) 设计一块双层接口板，集中连接 OLED 与外部 Flash，使用排针作为测量点。
 
-当前阶段为接口定义与设计准备。仓库包含引脚表、布线要求和验证清单，尚无 Altium 原理图、PCB 工程或打样实测结果。
+[下载可编辑板图](EnvIO.PcbDoc) · [物料表](BOM.csv) · [引脚与网络表](pins.csv) · [最终 AD 检查报告](EnvIO.drc)
+
+![由板文件生成的顶视图，红色为顶层铜线，蓝色为底层铜线](preview.svg)
+
+板框 40 × 30 mm，9 个元件、32 个焊盘、9 个过孔、10 个网络。板图由脚本辅助生成，使用 Altium Designer Enterprise 25.0.2 在本机加载并执行 DRC。首轮 4 处违例，调整过孔和丝印后复检为 0，未豁免。此版本为 PCB 布线练习，未完成独立原理图、ERC、打样或上电验证。
 
 ## 系统功能与通信接口
 
