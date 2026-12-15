@@ -12,10 +12,10 @@ J1 从 1 脚依次为 3V3、GND、PB6、PB7、PA4、PA5、PA6、PA7。J2 从 1 �
 
 ## 布局与复现
 
-1. 下载仓库 ZIP 并解压。用 Altium Designer 文件菜单直接打开 EnvIO.PcbDoc。这是带有网络和元件的 ASCII 板文件，保留原始换行，不要用网页复制文本。
+1. 下载仓库 ZIP，解压后进入 `archive/altium/`。用 Altium Designer 文件菜单直接打开 EnvIO.PcbDoc。这是带有网络和元件的 ASCII 板文件，保留原始换行，不要用网页复制文本。
 2. 在顶视图检查 J1、J2 的 1 脚和 U1 方向。SCL/SDA 走顶层，SCK 从底层绕过其他信号，经一个过孔返回顶层。信号线宽 0.25 mm，电源与地线 0.40 mm，过孔外径 0.70 mm，钻孔 0.30 mm。
 3. 工具 → 设计规则检查 → 运行 DRC。检查本次报告里的短路、未布线、间距、孔距、阻焊桥和丝印等 14 个启用项。线宽范围为 8 至 20 mil，铜间距、阻焊桥及丝印对阻焊间距按 10 mil 检查。
-4. 在仓库根目录执行 `python check.py`，再执行 `python preview.py`，只需 Python 3.10+。预览由板上铜线和焊盘坐标直接生成。脚本按中心端点检查网络连通，检查不同网络铜间距及板边余量，不包含完整 AD 规则或实物误差。查看[计算结果](geometry.txt)。
+4. 在 `archive/altium/` 目录中执行 `python check.py`，再执行 `python preview.py`，只需 Python 3.10+。预览由板上铜线和焊盘坐标直接生成。脚本按中心端点检查网络连通，检查不同网络铜间距及板边余量，不包含完整 AD 规则或实物误差。查看[计算结果](geometry.txt)。
 
 ## 两次本机 DRC 的差异
 
@@ -25,7 +25,7 @@ J1 从 1 脚依次为 3V3、GND、PB6、PB7、PA4、PA5、PA6、PA7。J2 从 1 �
 |C1 文字与焊盘阻焊开窗|7.225 mil|文字向上移动 0.33 mm|通过|
 |R2 文字与两处焊盘开窗|各 7.882 mil|文字向下移动 0.35 mm|通过|
 
-[首轮 Display.drc](Display.drc) 对应修改前的板图，[最终 EnvIO.drc](EnvIO.drc) 对应本仓库板图。报告已移除本机目录前缀。两次检查使用相同规则，未豁免任何违例。
+[首轮 Display.drc](Display.drc) 对应修改前的板图，[最终 EnvIO.drc](EnvIO.drc) 对应本目录的 EnvIO.PcbDoc。报告已移除本机目录前缀。两次检查使用相同规则，未豁免任何违例。
 
 ## 本版限制
 
