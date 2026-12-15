@@ -1,0 +1,33 @@
+{
+  "reviewed_at": "2026-12-15T10:02:42+08:00",
+  "project_sha256": "aac0d9f4109964279143431594ba64b0ab92487f024e172bb4aac93ef0d3f0fe",
+  "gerber_sha256": "2f3d701f3f7bf42ec718919a00347d49472a6468720b5095859ba34e3b6ffe8e",
+  "raw_records_match_archive": true,
+  "strict_p1": true,
+  "strict_pcb1": true,
+  "group_errors": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "ratlines": 0,
+  "pins_checked": 165,
+  "cam_identical_on_reparse": true,
+  "via_to_mask": {
+    "GTS": {
+      "via_barrel_edge_to_mask_opening_mm": 0.34921,
+      "via_land_edge_to_mask_opening_mm": 0.19921
+    },
+    "GBS": {
+      "via_barrel_edge_to_mask_opening_mm": 0.8492,
+      "via_land_edge_to_mask_opening_mm": 0.6992
+    }
+  },
+  "netlist_same_as_before_signature": true,
+  "physical_test": "pending"
+}

@@ -1,0 +1,94 @@
+{
+  "工程": "STM32 Irrigation Baseboard v1.1",
+  "项目署名": "张鑫溢 · 武汉华夏理工学院",
+  "工程 SHA256": "aac0d9f4109964279143431594ba64b0ab92487f024e172bb4aac93ef0d3f0fe",
+  "生产图 SHA256": "2f3d701f3f7bf42ec718919a00347d49472a6468720b5095859ba34e3b6ffe8e",
+  "P1 原理图电气规则检查": {
+    "原始记录保存时间": "2026-12-15T08:52:02+08:00",
+    "eda.sch_Drc.check(true,false,false)": true,
+    "eda.sch_Drc.check(true,false,true)": [],
+    "eda.sch_Document.checkComponentOverlaps()": {
+      "pageUuid": "d971b5debbea6b01",
+      "checkedCount": 54,
+      "overlaps": [],
+      "uncheckedComponents": []
+    }
+  },
+  "PCB1 设计规则检查": {
+    "详细结果时间": "2026-12-15T08:52:08+08:00",
+    "eda.pcb_Drc.check(true,false,false)": true,
+    "eda.pcb_Drc.check(true,false,true)": [],
+    "eda.pcb_Drc.checkDetailed({includeGroups:true})": {
+      "state": "passed",
+      "totalCount": 0,
+      "failedItems": 0,
+      "violations": [],
+      "checkedAt": 1797295928552,
+      "groups": [
+        {
+          "name": "Clearance Error",
+          "count": 0
+        },
+        {
+          "name": "Clearance Error in the same footprint",
+          "count": 0
+        },
+        {
+          "name": "Physical Error",
+          "count": 0
+        },
+        {
+          "name": "Differential Pair Error",
+          "count": 0
+        },
+        {
+          "name": "Connection Error",
+          "count": 0
+        },
+        {
+          "name": "Netlist Error",
+          "count": 0
+        },
+        {
+          "name": "Panel Interference",
+          "count": 0
+        },
+        {
+          "name": "Creepage Error",
+          "count": 0
+        }
+      ]
+    },
+    "eda.pcb_Document.getRatlines()": {
+      "items": [],
+      "hasMore": false,
+      "total": 0
+    }
+  },
+  "独立核对": {
+    "元件数": 54,
+    "端点数": 165,
+    "接入网络": 140,
+    "逐脚独立留空": 25,
+    "网络总数": 31,
+    "异网铜间距最小值mm": 0.245,
+    "Gerber断路": {},
+    "Gerber冲突": [],
+    "未归属铜区": [],
+    "丝印": {
+      "GTO": {
+        "mask_overlap_mm2": 0.0,
+        "mask_clearance_mm": 0.1015,
+        "via_drill_overlaps": [],
+        "edge_mm": 0.6171
+      },
+      "GBO": {
+        "mask_overlap_mm2": 0.0,
+        "mask_clearance_mm": 0.7153,
+        "via_drill_overlaps": [],
+        "edge_mm": 1.5006
+      }
+    }
+  },
+  "验证范围": "原生 API 检查及文件核对。未验证实物版本、插接、供电、无线通信或带泵运行。"
+}
